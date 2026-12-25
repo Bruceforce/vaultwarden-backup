@@ -57,7 +57,7 @@ include:
 
 pre-commit:
   stage: .pre
-  image: python:3.14
+  image: python:3.15
   script:
     - pip install pre-commit
     - pre-commit run --all-files
