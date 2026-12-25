@@ -1,3 +1,10 @@
+## [2.1.7](https://gitlab.com/1O/vaultwarden-backup/compare/v2.1.6...v2.1.7) (2026-12-25)
+
+### Bug Fixes
+
+* **deps:** update alpine docker tag to v3.24.2 ([a0ea63a](https://gitlab.com/1O/vaultwarden-backup/commit/a0ea63aa08ef2c123c775cb992701f2c52ae7cf8))
+* **deps:** update alpine docker tag to v3.24.3 ([a7a9b76](https://gitlab.com/1O/vaultwarden-backup/commit/a7a9b76db58947841d671023b95f86c754ca5e34))
+
 ## [2.1.6](https://gitlab.com/1O/vaultwarden-backup/compare/v2.1.5...v2.1.6) (2026-07-01)
 
 
